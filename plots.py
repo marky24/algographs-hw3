@@ -38,7 +38,7 @@ TITLES = {
     "genrmf_long": "genrmf_long — цепочка 2D-решёток",
     "rlg_wide": "rlg_wide — широкий слоистый граф",
     "vision_grid": "vision_grid — решётка из сегментации",
-    "rainbow": "rainbow (часть 3) — цепь с вложенными хордами",
+    "rainbow": "Часть 3 — цепь с вложенными хордами",
 }
 
 
